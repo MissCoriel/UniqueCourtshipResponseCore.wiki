@@ -16,3 +16,12 @@ These keys pertain to birthday gifts.  Each NPC chooses to use either **A** or *
 
 ## Refusal Keys
 These keys are for NPCs to refuse your Bouquets and Mermaid Pendants in certain conditions.  They replace **NPC.cs.3956 - NPC.cs.3961** and **NPC.cs.3965 -NPC.cs.3975**:
+* **rejectNPCA, rejectNPCB**: Generally used for not datable NPCs to refuse your bouquet, however datables will use it if you have less than two hearts (**500 FP**) with them.
+* **reject_two_heartsA, reject_two_heartsB**: Used when you attempt to give a NPC a bouquet when you have a minimum of two hearts but less than four.
+* **reject_four_heartsA, reject_four_heartsB**: Used when you attempt to give a NPC a bouquet when you have a minimum of four hearts but less than six.
+* **engageA, engageB**: If you are engaged and you attempt to give a NPC a mermaid pendant, the NPC will respond with these.
+* **marriedA, marriedB**: If you are already married and you attempt to give a NPC a mermaid pendant, the NPC will respond with these.
+* **refusal_no_heartsA, refusal_no_heartsB**: Used when you attempt to give a mermaid pendant to a datable NPC with less than two hearts.
+* **refusal_knownA, refusal_KnownB**: Used when you attempt to give a mermaid pendant to a datable NPC with more than two hearts.
+* **refusal_botherA, refusal_botherB**: Used when you annoy a NPC who has refused you already.
+
