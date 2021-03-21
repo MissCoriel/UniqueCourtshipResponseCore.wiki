@@ -1,0 +1,2 @@
+* Your UCR mod can be more dynamic by changing certain dialog using _When_ conditions.  Specifically, depending on the relationship of your NPC.  You can make some of their responses change when you give them a birthday gift after you're married or dating them for instance.  This is recommended, but not required.
+* Be expressive.  It's your NPC, so put yourself in their shoes while making the dialog.
