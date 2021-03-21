@@ -37,4 +37,4 @@ Creating a Content Patcher dialog mod is all that needs to happen to make your N
 			},
 		},
 ```
-This patch uses **<NPC>** to represent the name of the NPC.. so if your NPC's name is _Stennis_ then all instances of **<NPC>** will instead be _Stennis_.  
+This patch uses `<NPC>` to represent the name of the NPC.. so if your NPC's name is _Stennis_ then all instances of `<NPC>` will instead be _Stennis_.  
