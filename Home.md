@@ -5,7 +5,7 @@ The Response Core removes this issue by checking all NPC dialog and placing a se
 
 ## Creating a Response Core Mod
 Creating a Content Patcher dialog mod is all that needs to happen to make your NPC to have unique responses.  Below is an example patch for a datable NPC:
-``'
+```
 		{
 			"LogName": "<NPC>'s Messages",
 			"Action": "EditData",
@@ -41,4 +41,4 @@ Creating a Content Patcher dialog mod is all that needs to happen to make your N
 				"birthdayNeutralB": "...",
 			},
 		},
-``'
+```
