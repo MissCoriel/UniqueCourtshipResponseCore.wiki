@@ -37,6 +37,6 @@ These keys add unique responses to your spouse when they are (or you are) pregna
 * **morningsick**: This is selected as dialogue in the morning by hardcoding.  Occasionally, your pregnant spouse will claim she is sick.
 * **moodyPregnant**: At times, the game will select this as dialogue.  Your spouse will not be in the mood to cook for you.
 * **informPregnancyA, informPregnancyB**: When you select to have children with your spouse they will respond with one of these.
-* **yourePregnantA, yourPregnantB**: When you select to have children and you take the pregnancy role, your spouse will respond with one of these.
+* **yourePregnantA, yourePregnantB**: When you select to have children and you take the pregnancy role, your spouse will respond with one of these.
 * **annoyedParent**: At times, the game will select this showing they are a bit annoyed at their children.
 * **aloneTime**: At times, your spouse will use this to tell you they don't feeling being a parent.
